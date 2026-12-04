@@ -1,0 +1,3 @@
+# UEFI Shell script files are consumed from FAT32 media and should keep CRLF
+# line endings on checkout.
+*.nsh text eol=crlf

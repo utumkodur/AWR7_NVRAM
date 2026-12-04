@@ -1,0 +1,34 @@
+# =============================================================================
+#  AWR7_NVRAM - .gitignore
+# =============================================================================
+
+# Private working material (drafts, raw extracts, personal notes).
+# This directory must never enter git history.
+project_base/
+
+# Raw firmware / SPI / NVRAM dumps
+*.bin
+*.rom
+*.fd
+*.rw
+*.cap
+*.hdr
+*.bio
+
+# ACPI tables and decompiled sources
+*.aml
+*.dsl
+
+# Local command logs and read-back captures
+*.log
+awr7_nvram_backup*.txt
+
+# Operating system and editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
